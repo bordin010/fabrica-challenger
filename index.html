@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fábrica Challenge</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div id="inicio">
+        <div class="icone">🏭</div>
+
+        <h1>Fábrica Challenge</h1>
+
+        <p class="subtitulo">
+            Você está preparado para comandar uma fábrica?
+            Teste seus conhecimentos sobre o mundo industrial
+            e conquiste pontos!
+        </p>
+
+        <button class="iniciar" onclick="iniciarJogo()">
+            COMEÇAR DESAFIO 🚀
+        </button>
+    </div>
+
+    <div id="jogo" class="escondido">
+
+        <div class="info">
+            <span id="fase">Fase 1/5</span>
+            <span id="pontos">⭐ 0 pontos</span>
+        </div>
+
+        <div class="progresso">
+            <div class="barra" id="barra"></div>
+        </div>
+
+        <div class="icone" id="emoji">⚙️</div>
+
+        <h2 class="pergunta" id="pergunta"></h2>
+
+        <div class="opcoes" id="opcoes"></div>
+
+        <div class="feedback" id="feedback"></div>
+
+        <button class="proximo escondido" id="proximo"
+        onclick="proximaPergunta()">
+            PRÓXIMO DESAFIO ➜
+        </button>
+
+    </div>
+
+    <div id="final" class="escondido">
+
+        <div class="icone">🏆</div>
+
+        <h1>Desafio concluído!</h1>
+
+        <p class="subtitulo">
+            Você terminou o treinamento industrial!
+        </p>
+
+        <div class="resultado" id="resultado"></div>
+
+        <p id="mensagem"></p>
+
+        <button class="iniciar" onclick="reiniciar()">
+            JOGAR NOVAMENTE 🔄
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
